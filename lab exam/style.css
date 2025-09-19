@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #fefeff;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #0a0909;
+    margin-bottom: 20px;
+}
+
+/* Table container for centering */
+.table-container {
+    max-width: 1000px;
+    margin: 0 auto; /* center horizontally */
+    background: #030407;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Table styling */
+table {
+    width: 100%;
+  
+    text-align: center;
+   
+    border-radius: 6px;
+}
+
+th, td {
+    padding: 12px 15px;
+}
+
+/* Header */
+th {
+    background: #67819d;
+    color: rgb(14, 1, 1);
+    font-weight: bold;
+}
+
+/* Row hover effect */
+tr:hover {
+    background: #69b7eb;
+    cursor: pointer;
+}
+
+/* Buttons */
+.btn, .btn-edit, .btn-del {
+    top: 90%;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    
+}
+
+/* Different button colors */
+.btn { background: #7eb4e1; color: rgb(61, 90, 97); }
+.btn:hover { background: #577898; }
+
+.btn-edit { background: #ffc107; color: #333; }
+.btn-edit:hover { background: #e0a800; }
+
+.btn-del { background: #dc3545; color: white; }
+.btn-del:hover { background: #b02a37; }
+
+.success { color: green; font-weight: bold; }
+.error { color: red; font-weight: bold; }
